@@ -1,0 +1,7 @@
+# Hindsight: banco de memoria deste repositorio.
+# O plugin le "bank_id" no TOPO do arquivo (tomllib -> data["bank_id"]).
+# Uma chave sob [default] era ignorada silenciosamente pelo plugin.
+bank_id = "vaga"
+
+[default]
+bank = "vaga"
